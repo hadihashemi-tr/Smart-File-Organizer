@@ -46,7 +46,8 @@ Excel Online ve macOS desteklenmez.
 
 ### İndirme ve kurulum
 
-- v1.0 — Yakında yayınlanacak.
+- [v1.0 — SmartFileOrganizer.xlsm indir](https://github.com/hadihashemi-tr/Smart-File-Organizer/releases/download/v1.0/SmartFileOrganizer.xlsm)
+- [Tüm sürümler](https://github.com/hadihashemi-tr/Smart-File-Organizer/releases)
 
 Ek bir yazılım kurulumu gerekmez.
 
@@ -106,7 +107,8 @@ Excel Online and macOS are not supported.
 
 ### Download and installation
 
-- v1.0 — Coming soon.
+- [v1.0 — Download SmartFileOrganizer.xlsm](https://github.com/hadihashemi-tr/Smart-File-Organizer/releases/download/v1.0/SmartFileOrganizer.xlsm)
+- [All releases](https://github.com/hadihashemi-tr/Smart-File-Organizer/releases)
 
 No additional software installation is required.
 
