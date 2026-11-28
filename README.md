@@ -4,7 +4,9 @@
 ![Platform](https://img.shields.io/badge/platform-Windows-blue)
 ![Interface](https://img.shields.io/badge/interface-Türkçe-green)
 
-**Akıllı Dosya Düzenleyici** — Microsoft Excel üzerinden dosyaları türlerine göre otomatik olarak düzenleyen ücretsiz bir uygulama.
+**Akıllı Dosya Düzenleyici** — Windows için ücretsiz otomatik dosya düzenleme programı. İndirilenler ve diğer klasörlerdeki karışık dosyaları uzantılarına göre 10 kategoriye ayırır ve ilgili klasörlere taşır. Excel VBA altyapısıyla çalışır.
+
+[Resmi tanıtım sitesi](https://hadi-smart-file-organizer.hadihashemi-tr.chatgpt.site)
 
 ## Türkçe
 
@@ -82,7 +84,9 @@ Tüm makroları genel olarak etkinleştirmeniz önerilmez.
 
 ## English
 
-**Smart File Organizer** is a free Excel VBA application that automatically organizes files by type.
+**Smart File Organizer** is a free automatic file organizer for Windows. It sorts files in Downloads and other folders by extension into 10 categories, moving them into the appropriate folders. It runs on Excel VBA.
+
+[Official product website](https://hadi-smart-file-organizer.hadihashemi-tr.chatgpt.site)
 
 ### Features
 
